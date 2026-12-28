@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milan Boulesteix, graphiste et motion designer</title>
+<meta name="description" content="Portfolio de Milan Boulesteix (Kick Design), graphiste et motion designer. Je crée des visuels et je les mets en mouvement.">
+<link rel="canonical" href="https://kickdesignstudio.fr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Milan Boulesteix, graphiste et motion designer">
+<meta property="og:description" content="Je crée des visuels et je les mets en mouvement.">
+<meta property="og:url" content="https://kickdesignstudio.fr/">
+<meta property="og:image" content="https://kickdesignstudio.fr/ouverture.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="haut" id="accueil">
+  <a class="logo" href="#accueil" aria-label="Milan Boulesteix, retour en haut"><img src="logo.svg" alt="" width="41" height="48"></a>
+  <nav aria-label="Navigation principale">
+    <a href="#portfolio">Portfolio</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>Milan Boulesteix</h1>
+    <div class="intro-bas">
+      <p>Graphiste et motion designer. Je crée des visuels et je les mets en mouvement.</p>
+      <a class="bouton" href="#portfolio">Voir mes vidéos</a>
+    </div>
+  </section>
+
+  <section class="ouverture" aria-label="Extrait du projet Revolut">
+    <video id="ouverture" src="ouverture.mp4" poster="ouverture.jpg" autoplay muted loop playsinline aria-label="Animation Revolut, sans le son"></video>
+    <button type="button" id="pause" aria-label="Mettre l'animation en pause"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M0 0H5V16H0ZM9 0H14V16H9Z"/></svg></button>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="galerie">
+      <div class="noms" id="noms">
+        <button type="button" data-video="google" aria-pressed="true">Google</button>
+        <button type="button" data-video="revolut" aria-pressed="false">Revolut</button>
+        <button type="button" data-video="uber" aria-pressed="false">Uber</button>
+        <button type="button" data-video="calendrier" aria-pressed="false">Calendrier</button>
+        <button type="button" data-video="strava" aria-pressed="false">Strava</button>
+        <button type="button" data-video="imessage" aria-pressed="false">iMessage</button>
+      </div>
+      <video id="lecteur" src="google.mp4" poster="google.jpg" controls playsinline preload="none" aria-label="Vidéo Google"></video>
+      <p class="note">Projets personnels, réalisés sans lien avec les marques citées.</p>
+    </div>
+  </section>
+
+  <section class="apropos" id="apropos">
+    <h2>À propos</h2>
+    <div>
+      <p class="accroche">Je m'appelle Milan, j'ai 18 ans, et je suis graphiste et motion designer.</p>
+      <p>J'ai commencé par publier mes projets sur Instagram, sous le nom de Kick Design. Aujourd'hui, je travaille surtout l'animation : donner du rythme à une image pour qu'on la regarde jusqu'au bout.</p>
+      <p>Vous avez un projet, même encore flou ? Parlons-en.</p>
+      <p><a class="lien" href="https://www.instagram.com/kickdesign.studio" target="_blank" rel="noopener">Voir Kick Design sur Instagram</a></p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2>Un projet en tête&nbsp;?</h2>
+      <p>Dites-moi ce que vous voulez créer et pour quand. Je vous réponds par e-mail.</p>
+    </div>
+    <form id="formulaire" action="mailto:kickdesignstudio.co@gmail.com" method="post" enctype="text/plain">
+      <label for="nom">Nom</label>
+      <input id="nom" name="Nom" type="text" autocomplete="name" required>
+      <label for="projet">Votre projet</label>
+      <textarea id="projet" name="Projet" rows="6" required></textarea>
+      <button class="bouton" type="submit">Préparer l'e-mail</button>
+      <p class="petit" id="etat" role="status">Votre messagerie s'ouvre avec le message prêt à envoyer. Vous pouvez aussi écrire directement à <a href="mailto:kickdesignstudio.co@gmail.com">kickdesignstudio.co@gmail.com</a>.</p>
+      <p class="petit">Ce site n'enregistre rien. Votre nom et votre e-mail servent uniquement à vous répondre. <a href="mentions.html">En savoir plus</a></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <img src="logo.svg" alt="" width="41" height="48">
+  <p>© 2026 Milan Boulesteix. <a href="mentions.html">Mentions légales et confidentialité</a></p>
+  <div class="reseaux">
+    <a href="https://www.instagram.com/kickdesign.studio" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 200 200"><circle cx="100" cy="100" r="100"/><g fill="none" stroke="#fff" stroke-width="11"><rect x="54" y="54" width="92" height="92" rx="26"/><circle cx="100" cy="100" r="22"/></g><circle cx="126" cy="74" r="6.5" fill="#fff"/></svg></a>
+    <a href="mailto:kickdesignstudio.co@gmail.com" aria-label="Écrire un e-mail"><svg aria-hidden="true" viewBox="0 0 200 200"><circle cx="100" cy="100" r="100"/><g fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><rect x="49" y="64" width="102" height="72" rx="8"/><path d="M53 70L100 106L147 70"/></g></svg></a>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
